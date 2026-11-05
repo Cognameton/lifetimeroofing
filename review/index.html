@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave a Review | Lifetime Roofing &amp; Services</title>
+    <meta name="description" content="Share your experience with Lifetime Roofing & Services on Google.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://lifetimeroofingnservices.com/review/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .review-wrap{max-width:560px;margin:0 auto;padding:64px 20px;text-align:center}
+        .review-wrap img.logo-img{max-width:200px;height:auto;margin:0 auto 24px;display:block}
+        .review-wrap h1{margin-bottom:12px}
+        .review-wrap p{margin:0 0 24px}
+        .review-btn{display:inline-block;padding:14px 28px;border-radius:8px;font-weight:600;text-decoration:none}
+    </style>
+</head>
+<body>
+    <main class="review-wrap">
+        <a href="/"><img src="/images/logo.png" alt="Lifetime Roofing & Services logo" class="logo-img"></a>
+        <h1>How did we do?</h1>
+        <p>Thanks for choosing Lifetime Roofing &amp; Services. Your honest review on Google helps other Olive Branch homeowners find a roofer they can trust.</p>
+        <a id="reviewLink" class="nav-cta review-btn" href="https://g.page/r/CXSpWsDNNpQbEAI/review" rel="noopener">Leave a Google Review</a>
+        <p style="margin-top:24px;font-size:.9rem">Opens Google. Takes about 30 seconds.</p>
+    </main>
+    <script>
+        // Sends visitors straight to Google's review form. The button above stays as the fallback.
+        (function () {
+            var link = document.getElementById('reviewLink').getAttribute('href');
+            if (/^https:\/\//.test(link)) { setTimeout(function () { window.location.replace(link); }, 1200); }
+        })();
+    </script>
+</body>
+</html>
